@@ -22,6 +22,9 @@ pub struct Interface<C: reflectapi::rt::Client + Clone> {
     base_url: reflectapi::rt::Url,
 }
 
+
+
+
 impl<C: reflectapi::rt::Client + Clone> Interface<C> {
     pub fn try_new(client: C, base_url: reflectapi::rt::Url) -> std::result::Result<Self, reflectapi::rt::UrlParseError> {
         if base_url.cannot_be_a_base() {
@@ -56,6 +59,9 @@ pub struct Hotspot {
     pub x2: u32,
     pub y2: u32,
 }
+
+
+
 
 
 
